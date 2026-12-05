@@ -170,6 +170,9 @@ a.grant:hover { color: var(--ink); outline-color: var(--line); }
 .footer { border-top: 1px solid var(--line); }
 .footer .wrap { padding-top: 32px; padding-bottom: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 24px; font-size: 14px; color: var(--muted); }
 .footer-col { display: flex; flex-direction: column; gap: 6px; }
+.ico-link { display: inline-flex; align-items: center; gap: 9px; width: fit-content; }
+.ico-link .ico { width: 15px; height: 15px; flex: none; opacity: .8; transition: opacity .15s; }
+.ico-link:hover .ico { opacity: 1; }
 .footer-id { flex-direction: row; align-items: flex-start; gap: 18px; }
 .footer-logos { display: flex; align-items: center; gap: 14px; flex: none; padding-top: 2px; }
 .footer-logo-sep { width: 1px; height: 32px; background: var(--line); }
