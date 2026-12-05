@@ -5,6 +5,7 @@
 Research areas: evolutionary computation (population-based search dynamics, metaheuristic design), fitness landscape analysis (Exploratory Landscape Analysis, Local Optima Networks), machine learning for optimization (surrogate-assisted optimization, data-driven modeling), and optimization of predictive control problems.
 
 Contact: wachtelik@agh.edu.pl
+LinkedIn: https://www.linkedin.com/company/helix-agh/
 Partner institutions: Tomas Bata University (Zlín), Czech Technical University (Prague).
 
 ## Pages
