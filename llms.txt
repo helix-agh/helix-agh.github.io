@@ -10,13 +10,13 @@ Partner institutions: Tomas Bata University (Zlín), Czech Technical University 
 
 ## Pages
 
-- [Home](https://helix-agh.github.io/): research areas, software, news, grants, team, contact
-- [OPUS 25 project](https://helix-agh.github.io/opus25.html): NCN grant UMO-2023/49/B/ST6/01404, domain-agnostic synergetic combinations of global optimization metaheuristics
+- [Home](https://helix.agh.edu.pl/): research areas, software, news, grants, team, contact
+- [OPUS 25 project](https://helix.agh.edu.pl/opus25.html): NCN grant UMO-2023/49/B/ST6/01404, domain-agnostic synergetic combinations of global optimization metaheuristics
 - [Publications (BaDAP)](https://badap.agh.edu.pl/autorzy/zespoly/helix-00552?limit=20&language=en): full publication list in AGH's repository
 
 ## Open-source software
 
-- [lonkit](https://github.com/helix-agh/lonkit): Python library for constructing, analyzing, and visualizing Local Optima Networks; on PyPI as `lonkit`; docs at https://helix-agh.github.io/lonkit
+- [lonkit](https://github.com/helix-agh/lonkit): Python library for constructing, analyzing, and visualizing Local Optima Networks; on PyPI as `lonkit`; docs at https://helix.agh.edu.pl/lonkit
 - [orivex](https://github.com/helix-agh/orivex): fast Python engine for Exploratory Landscape Analysis (ELA) features, with an optional differentiable PyTorch backend
 - [clandscape](https://github.com/helix-agh/clandscape): constrained landscape features and benchmarks for constrained continuous optimization
 - [pyHMS](https://github.com/helix-agh/pyhms): Python implementation of the Hierarchic Memetic Strategy metaheuristic

@@ -13,5 +13,5 @@ pip install lonkit
 Key features include Basin-Hopping, Iterated Local Search sampling,
 Compressed Monotonic LONs, landscape metrics, and 2D/3D visualizations.
 
-Check out the [documentation](https://helix-agh.github.io/lonkit) and the
+Check out the [documentation](https://helix.agh.edu.pl/lonkit) and the
 [GitHub repository](https://github.com/helix-agh/lonkit) to get started.

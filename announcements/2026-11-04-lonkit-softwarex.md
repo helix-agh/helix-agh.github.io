@@ -10,5 +10,5 @@ Local Search), compress it into a CMLON, compute funnel metrics, and plot it in
 phase transition.
 
 This is joint work with Gabriela Ochoa (University of Stirling). Try it with
-`pip install lonkit` and see the [documentation](https://helix-agh.github.io/lonkit) and the
+`pip install lonkit` and see the [documentation](https://helix.agh.edu.pl/lonkit) and the
 [GitHub repository](https://github.com/helix-agh/lonkit).
